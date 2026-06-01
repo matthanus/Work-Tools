@@ -11,7 +11,7 @@ prompts/*.txt
 responses/*.txt
 
 # Jira exports — not committed (add your own to exports/)
-exports/*.csv
+exports/Release_*.csv
 
 # macOS
 .DS_Store

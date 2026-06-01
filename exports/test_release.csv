@@ -1,0 +1,5 @@
+Key,Summary,Description,Type,Status
+CS-6037,Let subscribers manage email preferences,Subscribers can now opt in or out of individual notification types from their account settings,Story,Done
+CS-5968,Invoice total miscalculated with partial credits,Fixed an edge case where partial credit memos caused the invoice total to display incorrectly,Bug,Done
+CS-6081,Add export button to billing history table,Added a CSV export option to the billing history page for admin users,Task,Done
+CS-9999,Work in progress feature,Not finished yet,Story,In Progress
