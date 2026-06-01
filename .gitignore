@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Generated content — not committed
+prompts/*.txt
+responses/*.txt
+
+# Jira exports — not committed (add your own to exports/)
+exports/*.csv
+
+# macOS
+.DS_Store
